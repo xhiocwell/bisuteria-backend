@@ -2,8 +2,8 @@ import { useEffect, useState } from "react";
 import "./ModalProducto.css";
 import { useCarrito } from "../context/CarritoContext";
 
-const API_URL = "http://localhost:3000";
-const NUMERO_WHATSAPP = "59178894203";
+const API_URL = import.meta.env.VITE_API_URL ?? "";
+const NUMERO_WHATSAPP = "59177590392";
 
 export default function ModalProducto({ producto, onClose }) {
     const { agregar, abrirCarrito } = useCarrito();

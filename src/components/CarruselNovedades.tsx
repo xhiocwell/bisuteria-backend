@@ -24,34 +24,32 @@ function CarruselNovedades() {
 
     // CARGAR NOVEDADES
     useEffect(() => {
-        const cargarNovedades = async () => {
-            try {
-                const respuesta = await fetch(
-                    "http://localhost:3000/api/productos/novedades"
-                );
+    const cargarNovedades = async () => {
+        try {
+            const respuesta = await fetch("/api/productos/novedades");
 
-                if (!respuesta.ok) {
-                    throw new Error(`Error HTTP: ${respuesta.status}`);
-                }
-
-                const datos: Producto[] = await respuesta.json();
-
-                const productosValidos = datos.filter(
-                    (producto) => producto.imagen
-                );
-
-                setProductos(productosValidos);
-
-            } catch (error) {
-                console.error("Error cargando novedades:", error);
-                setError("No se pudieron cargar las novedades.");
-            } finally {
-                setCargando(false);
+            if (!respuesta.ok) {
+                throw new Error(`Error HTTP: ${respuesta.status}`);
             }
-        };
 
-        cargarNovedades();
-    }, []);
+            const datos: Producto[] = await respuesta.json();
+
+            const productosValidos = datos.filter(
+                (producto) => producto.imagen
+            );
+
+            setProductos(productosValidos);
+
+        } catch (error) {
+            console.error("Error cargando novedades:", error);
+            setError("No se pudieron cargar las novedades.");
+        } finally {
+            setCargando(false);
+        }
+    };
+
+    cargarNovedades();
+}, []);
 
     // CARRUSEL AUTOMÁTICO (solo si hay 4+ productos)
     useEffect(() => {
