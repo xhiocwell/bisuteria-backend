@@ -3,7 +3,7 @@ import { useEffect, useMemo, useState } from "react";
 import "./Productos.css";
 import ModalProducto from "../components/ModalProducto";
 
-const API_URL = import.meta.env.VITE_API_URL || "http://localhost:3000";
+const API_URL = import.meta.env.VITE_API_URL ?? "";
 
 // Categorías reales de MySQL
 const CATEGORIAS = [
