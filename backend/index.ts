@@ -3,6 +3,8 @@ import cors from "cors";
 import { db } from "./database";
 import adminRoutes from "./routes/admin.routes";
 import type { RowDataPacket } from "mysql2";
+import path from "path";
+import { fileURLToPath } from "url";
 
 const app = express();
 
@@ -242,6 +244,25 @@ app.get("/api/productos/:id", async (req, res) => {
 // ADMIN ROUTER (login, stats, CRUD, imágenes)
 // =====================================================
 app.use("/api/admin", adminRoutes);
+
+// =====================================================
+// SERVIR FRONTEND (React build) EN PRODUCCIÓN
+// =====================================================
+if (process.env.NODE_ENV === "production") {
+    const __filename = fileURLToPath(import.meta.url);
+    const __dirname = path.dirname(__filename);
+    // El dist/ está en la raíz del proyecto, un nivel arriba de backend/
+    const distPath = path.resolve(__dirname, "../dist");
+
+    // 1. Servir archivos estáticos (JS, CSS, imágenes)
+    app.use(express.static(distPath));
+
+    // 2. Catch-all: cualquier ruta que no sea /api devuelve index.html
+    app.get("*", (req, res, next) => {
+        if (req.path.startsWith("/api")) return next();
+        res.sendFile(path.join(distPath, "index.html"));
+    });
+}
 
 // =====================================================
 // SERVIDOR
