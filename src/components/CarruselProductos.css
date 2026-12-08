@@ -1,0 +1,180 @@
+
+/* SECCIÓN GENERAL */
+.mas-vendidos {
+    max-width: 1200px;
+    margin: 70px auto;
+    padding: 0 25px;
+}
+
+/* ENCABEZADO */
+.mas-vendidos-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.subtitulo-seccion {
+    color: #b18b55;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+
+.mas-vendidos-header h2 {
+    font-size: 32px;
+    color: #40372f;
+    font-weight: 600;
+    margin: 8px 0;
+}
+
+.mas-vendidos-header p {
+    color: #8b8076;
+    font-size: 14px;
+    margin: 0;
+}
+
+/* BOTONES */
+.carrusel-controles {
+    display: flex;
+    gap: 10px;
+}
+
+.carrusel-btn {
+    width: 42px;
+    height: 42px;
+    border: 1px solid #e5d9c9;
+    border-radius: 50%;
+    background: #fff;
+    color: #8c7049;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.carrusel-btn:hover {
+    background: #b18b55;
+    color: white;
+}
+
+/* CARRUSEL */
+.productos-carrusel {
+    display: flex;
+    gap: 22px;
+    overflow-x: auto;
+    padding: 5px 3px 20px;
+    scrollbar-width: none;
+}
+
+.productos-carrusel::-webkit-scrollbar {
+    display: none;
+}
+
+/* TARJETAS EXCLUSIVAS */
+.productos-carrusel .producto-card {
+    flex: 0 0 245px;
+    min-width: 0;
+    background: #fff;
+    border: 1px solid #eee8df;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform .3s ease, box-shadow .3s ease;
+}
+
+.productos-carrusel .producto-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(64, 55, 47, .10);
+}
+
+/* IMÁGENES */
+.productos-carrusel .producto-imagen {
+    position: relative;
+    width: 100%;
+    height: 220px;
+    background: #f8f5f0;
+    overflow: hidden;
+}
+
+.productos-carrusel .producto-imagen img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* INFORMACIÓN */
+.productos-carrusel .producto-info {
+    display: block;
+    padding: 17px;
+    background: #fff;
+    min-height: 85px;
+}
+
+.productos-carrusel .producto-info h3 {
+    display: block;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 1.4;
+    color: #40372f;
+    margin: 0 0 10px;
+}
+
+.productos-carrusel .producto-precio {
+    display: block;
+    font-size: 17px;
+    font-weight: 600;
+    color: #b18b55;
+}
+
+/* MENSAJES */
+.mensaje-carrusel {
+    text-align: center;
+    color: #8b8076;
+    padding: 35px 10px;
+}
+
+/* TABLET */
+@media (max-width: 768px) {
+    .mas-vendidos {
+        margin: 45px auto;
+    }
+
+    .mas-vendidos-header h2 {
+        font-size: 26px;
+    }
+
+    .productos-carrusel .producto-card {
+        flex-basis: 220px;
+    }
+
+    .productos-carrusel .producto-imagen {
+        height: 200px;
+    }
+}
+
+/* CELULAR */
+@media (max-width: 480px) {
+    .mas-vendidos {
+        padding: 0 15px;
+    }
+
+    .mas-vendidos-header h2 {
+        font-size: 23px;
+    }
+
+    .mas-vendidos-header p {
+        font-size: 12px;
+    }
+
+    .carrusel-btn {
+        width: 34px;
+        height: 34px;
+    }
+
+    .productos-carrusel .producto-card {
+        flex-basis: 190px;
+    }
+
+    .productos-carrusel .producto-imagen {
+        height: 175px;
+    }
+}

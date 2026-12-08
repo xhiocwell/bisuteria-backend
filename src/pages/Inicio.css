@@ -1,0 +1,251 @@
+
+.inicio {
+    background: #fff;
+    color: #40372f;
+}
+
+.inicio-hero {
+    min-height: 540px;
+    display: flex;
+    align-items: center;
+    padding: 70px 10%;
+    background:
+        linear-gradient(90deg, rgba(35, 29, 23, .72), rgba(35, 29, 23, .12)),
+        url("https://images.unsplash.com/photo-1611652022419-a9419f74343d?w=1800")
+        center/cover no-repeat;
+}
+
+.inicio-hero-content {
+    max-width: 570px;
+    color: white;
+}
+
+.inicio-hero-content span,
+.inicio-titulo span,
+.inicio-promocion span {
+    color: #c9a36c;
+    font-size: 12px;
+    letter-spacing: 4px;
+    font-weight: 600;
+}
+
+.inicio-hero h1 {
+    font-size: clamp(38px, 5vw, 65px);
+    line-height: 1.15;
+    margin: 22px 0;
+    font-weight: 500;
+}
+
+.inicio-hero p {
+    line-height: 1.8;
+    color: #eee5dc;
+    max-width: 440px;
+    margin-bottom: 30px;
+}
+
+.inicio-btn {
+    display: inline-block;
+    background: #b18b55;
+    color: white;
+    padding: 15px 28px;
+    text-decoration: none;
+    transition: .3s;
+}
+
+.inicio-btn:hover {
+    background: #927044;
+    transform: translateY(-2px);
+}
+
+.inicio-categorias {
+    padding: 85px 7%;
+}
+
+.inicio-titulo {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.inicio-titulo h2 {
+    font-size: 36px;
+    font-weight: 500;
+    margin: 12px 0;
+}
+
+.inicio-titulo p {
+    color: #8b8076;
+}
+
+
+
+
+.categoria-joyas {
+    background-image: url('/public/imagenes/joyas.jpg');
+}
+
+.categoria-accesorios {
+    background-image: url('/public/imagenes/articulos.PNG');
+}
+
+.categoria-regalos {
+    background-image: url('/public/imagenes/regalos.PNG');
+}
+/* CONTENEDOR DE CATEGORÍAS */
+.categorias-grid {
+    max-width: 1100px;
+    margin: 35px auto;
+    padding: 0 15px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+/* TARJETAS */
+.categoria-card {
+    position: relative;
+    min-height: 260px;
+    padding: 30px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+
+    text-align: center;
+    text-decoration: none;
+    color: #40372f;
+
+    
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    border-radius: 15px;
+    overflow: hidden;
+    border: none;
+
+    transition: transform .35s ease, box-shadow .35s ease;
+}
+
+/* DEGRADADO BLANCO */
+.categoria-card::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        to top,
+        rgba(255, 255, 255, 0.96) 0%,
+        rgba(255, 255, 255, 0.82) 40%,
+        rgba(255, 255, 255, 0.12) 100%
+    );
+    transition: .35s ease;
+}
+
+/* CONTENIDO */
+.categoria-card > * {
+    position: relative;
+    z-index: 1;
+}
+
+/* HOVER */
+.categoria-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 30px rgba(64, 55, 47, 0.13);
+}
+
+.categoria-card:hover::before {
+    background: linear-gradient(
+        to top,
+        rgba(255, 255, 255, 0.98) 0%,
+        rgba(255, 255, 255, 0.65) 45%,
+        rgba(255, 255, 255, 0.02) 100%
+    );
+}
+
+/* ICONOS */
+.categoria-icon {
+    font-size: 38px;
+    color: #b18b55;
+    margin-bottom: 12px;
+}
+
+/* TITULOS */
+.categoria-card h3 {
+    font-size: 22px;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+    color: #40372f;
+    margin: 0 0 8px;
+}
+
+/* DESCRIPCIONES */
+.categoria-card p {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #756b61;
+    margin: 0;
+    max-width: 240px;
+}
+
+/* TABLETS */
+@media (max-width: 768px) {
+    .categorias-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 16px;
+    }
+
+    .categoria-card {
+        min-height: 230px;
+    }
+}
+
+/* CELULARES */
+@media (max-width: 480px) {
+    .categorias-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .categoria-card {
+        min-height: 220px;
+    }
+}
+
+
+
+
+
+
+
+
+.inicio-promocion {
+    padding: 85px 10%;
+    text-align: center;
+    background: #f4eee6;
+}
+
+.inicio-promocion h2 {
+    max-width: 650px;
+    margin: 20px auto;
+    font-size: 38px;
+    font-weight: 500;
+}
+
+.inicio-promocion p {
+    color: #81766c;
+    margin-bottom: 30px;
+    line-height: 1.8;
+}
+
+@media (max-width: 700px) {
+    .inicio-hero {
+        min-height: 450px;
+        padding: 50px 7%;
+    }
+
+    .categorias-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .inicio-promocion h2 {
+        font-size: 29px;
+    }
+}

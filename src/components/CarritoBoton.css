@@ -1,0 +1,33 @@
+.carrito-boton {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    border: none;
+    background: transparent;
+    color: #40372f;
+    cursor: pointer;
+    border-radius: 50%;
+    transition: 0.2s;
+}
+.carrito-boton:hover { background: #f4ede8; }
+
+.carrito-boton-badge {
+    position: absolute;
+    top: 2px;
+    right: 0;
+    min-width: 18px;
+    height: 18px;
+    padding: 0 5px;
+    border-radius: 9px;
+    background: #a9816e;
+    color: white;
+    font-size: 10px;
+    font-weight: 700;
+    display: grid;
+    place-items: center;
+    line-height: 1;
+    border: 2px solid #fff;
+}

@@ -1,0 +1,180 @@
+/* SECCIÓN GENERAL */
+.carrusel-novedades {
+    max-width: 1200px;
+    margin: 70px auto;
+    padding: 0 25px;
+}
+
+/* ENCABEZADO */
+.novedades-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.carrusel-novedades .subtitulo-seccion {
+    color: #b18b55;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+
+.novedades-header h2 {
+    font-size: 32px;
+    color: #40372f;
+    font-weight: 600;
+    margin: 8px 0;
+}
+
+.novedades-header p {
+    color: #8b8076;
+    font-size: 14px;
+    margin: 0;
+}
+
+/* BOTONES */
+.carrusel-novedades .carrusel-controles {
+    display: flex;
+    gap: 10px;
+}
+
+.carrusel-novedades .carrusel-btn {
+    width: 42px;
+    height: 42px;
+    border: 1px solid #e5d9c9;
+    border-radius: 50%;
+    background: #fff;
+    color: #8c7049;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background .2s, color .2s;
+}
+
+.carrusel-novedades .carrusel-btn:hover {
+    background: #b18b55;
+    color: white;
+}
+
+/* CARRUSEL */
+.carrusel-novedades .productos-carrusel {
+    display: flex;
+    gap: 22px;
+    overflow-x: auto;
+    padding: 5px 3px 20px;
+    scrollbar-width: none;
+}
+
+.carrusel-novedades .productos-carrusel::-webkit-scrollbar {
+    display: none;
+}
+
+/* TARJETAS */
+.carrusel-novedades .producto-card {
+    flex: 0 0 245px;
+    min-width: 0;
+    background: #fff;
+    border: 1px solid #eee8df;
+    border-radius: 12px;
+    overflow: hidden;
+    cursor: pointer;
+    transition: transform .3s ease, box-shadow .3s ease;
+}
+
+.carrusel-novedades .producto-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(64, 55, 47, .10);
+}
+
+/* IMÁGENES */
+.carrusel-novedades .producto-imagen {
+    position: relative;
+    width: 100%;
+    height: 220px;
+    background: #f8f5f0;
+    overflow: hidden;
+}
+
+.carrusel-novedades .producto-imagen img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* INFORMACIÓN */
+.carrusel-novedades .producto-info {
+    display: block;
+    padding: 17px;
+    background: #fff;
+    min-height: 85px;
+}
+
+.carrusel-novedades .producto-info h3 {
+    display: block;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 1.4;
+    color: #40372f;
+    margin: 0 0 10px;
+}
+
+.carrusel-novedades .producto-precio {
+    display: block;
+    font-size: 17px;
+    font-weight: 600;
+    color: #b18b55;
+}
+
+/* MENSAJES */
+.carrusel-novedades .mensaje-carrusel {
+    text-align: center;
+    color: #8b8076;
+    padding: 35px 10px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .carrusel-novedades {
+        margin: 45px auto;
+    }
+
+    .novedades-header h2 {
+        font-size: 26px;
+    }
+
+    .carrusel-novedades .producto-card {
+        flex-basis: 220px;
+    }
+
+    .carrusel-novedades .producto-imagen {
+        height: 200px;
+    }
+}
+
+@media (max-width: 480px) {
+    .carrusel-novedades {
+        padding: 0 15px;
+    }
+
+    .novedades-header h2 {
+        font-size: 23px;
+    }
+
+    .novedades-header p {
+        font-size: 12px;
+    }
+
+    .carrusel-novedades .carrusel-btn {
+        width: 34px;
+        height: 34px;
+    }
+
+    .carrusel-novedades .producto-card {
+        flex-basis: 190px;
+    }
+
+    .carrusel-novedades .producto-imagen {
+        height: 175px;
+    }
+}

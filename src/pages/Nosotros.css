@@ -1,0 +1,628 @@
+
+/* =====================================
+   NOSOTROS - ESTILOS GENERALES
+===================================== */
+
+.nosotros-page {
+    width: 100%;
+    overflow: hidden;
+    background: #fffdfb;
+    color: #40352f;
+    font-family: 'Poppins', sans-serif;
+}
+
+.nosotros-page * {
+    box-sizing: border-box;
+}
+
+.nosotros-page a {
+    text-decoration: none;
+}
+
+
+/* =====================================
+   PORTADA
+===================================== */
+
+.nosotros-hero {
+    min-height: 540px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    padding: 80px 10%;
+    overflow: hidden;
+    background: linear-gradient(
+        110deg,
+        #f5e9df 0%,
+        #f8eee8 50%,
+        #ead7ca 100%
+    );
+}
+
+.nosotros-hero-fondo {
+    position: absolute;
+    width: 480px;
+    height: 480px;
+    border-radius: 50%;
+    right: 8%;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(255,255,255,0.35);
+    border: 1px solid rgba(255,255,255,0.5);
+}
+
+.nosotros-hero-contenido {
+    position: relative;
+    z-index: 2;
+    max-width: 650px;
+}
+
+.nosotros-etiqueta,
+.nosotros-subtitulo {
+    color: #a27b68;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 3px;
+}
+
+.nosotros-hero h1 {
+    font-family: Georgia, serif;
+    font-size: clamp(42px, 5vw, 68px);
+    line-height: 1.15;
+    font-weight: 400;
+    color: #49372e;
+    margin: 25px 0;
+}
+
+.nosotros-hero h1 span,
+.nosotros-historia-texto h2 span,
+.ubicacion-texto h2 span {
+    color: #a47d68;
+    font-style: italic;
+}
+
+.nosotros-hero-contenido > p {
+    max-width: 490px;
+    color: #79675d;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+.nosotros-hero-btn {
+    margin-top: 25px;
+    display: inline-flex;
+    align-items: center;
+    gap: 25px;
+    padding: 15px 23px;
+    background: #765746;
+    color: white;
+    font-size: 12px;
+    letter-spacing: 0.5px;
+    border-radius: 4px;
+    transition: 0.3s;
+}
+
+.nosotros-hero-btn:hover {
+    background: #50392d;
+    transform: translateY(-3px);
+}
+
+.nosotros-hero-decoracion {
+    position: absolute;
+    right: 18%;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 2;
+}
+
+.nosotros-hero-decoracion span {
+    font-size: 170px;
+    color: rgba(145, 104, 81, 0.4);
+}
+
+
+/* =====================================
+   HISTORIA
+===================================== */
+
+.nosotros-historia {
+    max-width: 1200px;
+    margin: auto;
+    padding: 110px 35px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 90px;
+}
+
+.nosotros-historia-imagen {
+    min-height: 440px;
+    position: relative;
+    background: linear-gradient(145deg, #ead8ca, #c9a994);
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.historia-imagen-placeholder {
+    text-align: center;
+    color: #fffaf6;
+}
+
+.historia-imagen-placeholder span {
+    font-size: 100px;
+}
+
+.historia-imagen-placeholder p {
+    font-size: 11px;
+    letter-spacing: 4px;
+}
+
+.historia-sello {
+    position: absolute;
+    right: -25px;
+    bottom: 35px;
+    background: #fffdfb;
+    padding: 20px 30px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+.historia-sello span {
+    font-size: 27px;
+    color: #a47d68;
+}
+
+.historia-sello p {
+    margin: 5px 0 0;
+    font-family: Georgia, serif;
+    font-size: 14px;
+}
+
+.nosotros-historia-texto h2,
+.ubicacion-texto h2 {
+    font-family: Georgia, serif;
+    font-size: 43px;
+    line-height: 1.2;
+    font-weight: 400;
+    margin: 22px 0;
+    color: #49372e;
+}
+
+.nosotros-historia-texto > p,
+.ubicacion-texto > p {
+    color: #83736a;
+    font-size: 13px;
+    line-height: 2;
+    margin-bottom: 18px;
+}
+
+.historia-firma {
+    display: flex;
+    flex-direction: column;
+    margin-top: 30px;
+    gap: 5px;
+}
+
+.historia-firma span {
+    color: #a18c80;
+    font-family: Georgia, serif;
+    font-style: italic;
+}
+
+.historia-firma strong {
+    color: #765746;
+    font-family: Georgia, serif;
+    font-size: 19px;
+}
+
+
+/* =====================================
+   GALERÍA
+===================================== */
+
+.nosotros-galeria {
+    padding: 100px 7%;
+    background: #f8f3ef;
+}
+
+.nosotros-seccion-titulo {
+    text-align: center;
+    margin: 0 auto 55px;
+    max-width: 600px;
+}
+
+.nosotros-seccion-titulo h2 {
+    font-family: Georgia, serif;
+    font-size: 42px;
+    font-weight: 400;
+    color: #49372e;
+    margin: 15px 0;
+}
+
+.nosotros-seccion-titulo p {
+    color: #89776c;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.galeria-tienda {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(2, 230px);
+    gap: 15px;
+}
+
+.galeria-tienda-item {
+    position: relative;
+    padding: 0;
+    border: none;
+    overflow: hidden;
+    cursor: pointer;
+    border-radius: 5px;
+    background: #ead8ca;
+}
+
+.galeria-item-1 {
+    grid-column: span 2;
+    grid-row: span 2;
+}
+
+.galeria-item-2 {
+    grid-column: span 2;
+}
+
+.galeria-tienda-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.6s ease;
+}
+
+.galeria-tienda-item:hover img {
+    transform: scale(1.07);
+}
+
+.galeria-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(48, 32, 24, 0.2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: 0.3s;
+}
+
+.galeria-overlay span {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    background: white;
+    color: #765746;
+    font-size: 28px;
+    display: grid;
+    place-items: center;
+}
+
+.galeria-tienda-item:hover .galeria-overlay {
+    opacity: 1;
+}
+
+
+/* =====================================
+   VALORES
+===================================== */
+
+.nosotros-valores {
+    padding: 105px 7%;
+}
+
+.valores-grid {
+    max-width: 1100px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.valor-card {
+    text-align: center;
+    padding: 40px 25px;
+    border: 1px solid #eee4dc;
+    background: white;
+    transition: 0.3s;
+}
+
+.valor-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 15px 35px rgba(80, 55, 40, 0.08);
+}
+
+.valor-icono {
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    background: #f6ede7;
+    color: #a47d68;
+    display: grid;
+    place-items: center;
+    margin: 0 auto 20px;
+    font-size: 30px;
+}
+
+.valor-card h3 {
+    font-family: Georgia, serif;
+    font-size: 23px;
+    font-weight: 400;
+    color: #654b3d;
+    margin-bottom: 12px;
+}
+
+.valor-card p {
+    font-size: 12px;
+    color: #928078;
+    line-height: 1.9;
+}
+
+
+/* =====================================
+   UBICACIÓN
+===================================== */
+
+.nosotros-ubicacion {
+    padding: 100px 8%;
+    display: grid;
+    grid-template-columns: 0.8fr 1.2fr;
+    gap: 70px;
+    align-items: center;
+    background: #f8f3ef;
+}
+
+.ubicacion-texto {
+    max-width: 430px;
+}
+
+.ubicacion-dato {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin: 30px 0;
+}
+
+.ubicacion-icono {
+    width: 48px;
+    height: 48px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: #eadbd0;
+    color: #765746;
+    font-size: 25px;
+}
+
+.ubicacion-dato strong {
+    font-size: 13px;
+    color: #5b4539;
+}
+
+.ubicacion-dato p {
+    margin-top: 5px;
+    color: #928078;
+    font-size: 12px;
+}
+
+.ubicacion-boton {
+    display: inline-flex;
+    gap: 30px;
+    align-items: center;
+    background: #765746;
+    color: white;
+    padding: 15px 24px;
+    font-size: 12px;
+    border-radius: 4px;
+    transition: 0.3s;
+}
+
+.ubicacion-boton:hover {
+    background: #50392d;
+    transform: translateY(-3px);
+}
+
+.ubicacion-mapa {
+    height: 390px;
+    overflow: hidden;
+    border-radius: 6px;
+    box-shadow: 0 15px 40px rgba(50, 30, 20, 0.1);
+}
+
+.ubicacion-mapa iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+
+/* =====================================
+   CIERRE
+===================================== */
+
+.nosotros-final {
+    padding: 95px 20px;
+    text-align: center;
+    background: #765746;
+    color: white;
+}
+
+.nosotros-final > span {
+    font-size: 35px;
+    color: #e8cbbb;
+}
+
+.nosotros-final h2 {
+    font-family: Georgia, serif;
+    font-size: 42px;
+    font-weight: 400;
+    line-height: 1.3;
+    margin: 20px 0;
+}
+
+.nosotros-final p {
+    font-size: 13px;
+    color: #eadbd0;
+}
+
+
+/* =====================================
+   LIGHTBOX
+===================================== */
+
+.galeria-lightbox {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    background: rgba(20, 15, 12, 0.94);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 50px;
+}
+
+.galeria-lightbox img {
+    max-width: 90%;
+    max-height: 85vh;
+    object-fit: contain;
+    border-radius: 5px;
+}
+
+.lightbox-cerrar {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    color: white;
+    background: transparent;
+    border: none;
+    font-size: 45px;
+    cursor: pointer;
+}
+
+
+/* =====================================
+   RESPONSIVE
+===================================== */
+
+@media (max-width: 900px) {
+
+    .nosotros-historia {
+        gap: 45px;
+    }
+
+    .nosotros-ubicacion {
+        gap: 35px;
+        padding: 80px 5%;
+    }
+
+    .galeria-tienda {
+        grid-template-rows: repeat(2, 180px);
+    }
+
+}
+
+@media (max-width: 700px) {
+
+    .nosotros-hero {
+        min-height: 480px;
+        padding: 70px 7%;
+    }
+
+    .nosotros-hero-decoracion {
+        right: 5%;
+        opacity: 0.35;
+    }
+
+    .nosotros-hero-decoracion span {
+        font-size: 110px;
+    }
+
+    .nosotros-historia {
+        padding: 75px 25px;
+        grid-template-columns: 1fr;
+        gap: 45px;
+    }
+
+    .nosotros-historia-imagen {
+        min-height: 320px;
+    }
+
+    .nosotros-historia-texto h2,
+    .ubicacion-texto h2 {
+        font-size: 35px;
+    }
+
+    .nosotros-galeria,
+    .nosotros-valores {
+        padding: 75px 20px;
+    }
+
+    .nosotros-seccion-titulo h2 {
+        font-size: 34px;
+    }
+
+    .galeria-tienda {
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(3, 180px);
+        gap: 10px;
+    }
+
+    .galeria-item-1 {
+        grid-column: span 2;
+        grid-row: span 1;
+    }
+
+    .galeria-item-2 {
+        grid-column: span 1;
+    }
+
+    .valores-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .nosotros-ubicacion {
+        grid-template-columns: 1fr;
+        padding: 75px 25px;
+    }
+
+    .ubicacion-mapa {
+        height: 320px;
+    }
+
+    .nosotros-final h2 {
+        font-size: 32px;
+    }
+
+}
+
+@media (max-width: 400px) {
+
+    .nosotros-hero h1 {
+        font-size: 39px;
+    }
+
+    .galeria-tienda {
+        grid-template-rows: repeat(3, 145px);
+    }
+
+    .galeria-lightbox {
+        padding: 15px;
+    }
+
+    .galeria-lightbox img {
+        max-width: 100%;
+    }
+
+}

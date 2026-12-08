@@ -1,0 +1,413 @@
+/* FONDO DEL MODAL */
+.modal-producto-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    background: rgba(35, 27, 23, 0.62);
+    backdrop-filter: blur(5px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 25px;
+    animation: modalAparecer 0.25s ease;
+}
+
+/* CONTENEDOR */
+.modal-producto {
+    position: relative;
+    width: 100%;
+    max-width: 1000px;
+    max-height: 90vh;
+    overflow-y: auto;
+    background: #fffdfb;
+    border-radius: 13px;
+    box-shadow: 0 25px 80px rgba(0, 0, 0, 0.2);
+    animation: modalSubir 0.3s ease;
+}
+
+.modal-producto-cerrar {
+    position: absolute;
+    top: 15px;
+    right: 18px;
+    z-index: 5;
+    width: 38px;
+    height: 38px;
+    border: none;
+    border-radius: 50%;
+    background: white;
+    color: #51453e;
+    font-size: 28px;
+    line-height: 1;
+    cursor: pointer;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.1);
+    transition: 0.2s;
+}
+
+.modal-producto-cerrar:hover {
+    background: #a9816e;
+    color: white;
+}
+
+/* CONTENIDO */
+.modal-producto-contenido {
+    display: grid;
+    grid-template-columns: 1.05fr 0.95fr;
+    gap: 45px;
+    padding: 45px;
+}
+
+/* GALERÍA */
+.modal-producto-galeria {
+    min-width: 0;
+}
+
+.modal-producto-imagen-principal {
+    width: 100%;
+    aspect-ratio: 1 / 1.05;
+    background: #f3efeb;
+    border-radius: 9px;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.modal-producto-imagen-principal img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.modal-producto-sin-imagen {
+    color: #93877e;
+    font-size: 14px;
+}
+
+.modal-producto-miniaturas {
+    display: flex;
+    gap: 10px;
+    overflow-x: auto;
+    padding: 15px 2px 8px;
+}
+
+.modal-miniatura {
+    flex: 0 0 75px;
+    height: 75px;
+    padding: 0;
+    border: 2px solid transparent;
+    border-radius: 6px;
+    overflow: hidden;
+    cursor: pointer;
+    background: #f3efeb;
+    transition: 0.2s;
+}
+
+.modal-miniatura img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.modal-miniatura:hover,
+.modal-miniatura.seleccionada {
+    border-color: #a9816e;
+}
+
+.modal-producto-cantidad {
+    display: block;
+    margin-top: 7px;
+    color: #a0948b;
+    font-size: 11px;
+}
+
+/* INFORMACIÓN */
+.modal-producto-info {
+    padding: 12px 0;
+    min-width: 0;
+}
+
+.modal-producto-etiqueta {
+    color: #a9816e;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.modal-producto-info h2 {
+    margin: 15px 0 8px;
+    color: #39302b;
+    font-family: Georgia, serif;
+    font-size: clamp(25px, 3vw, 34px);
+    line-height: 1.2;
+    font-weight: 400;
+}
+
+.modal-producto-codigo {
+    margin: 0;
+    color: #a39a93;
+    font-size: 12px;
+}
+
+.modal-producto-precio {
+    margin: 22px 0;
+    color: #a9816e;
+    font-family: Georgia, serif;
+    font-size: 29px;
+    font-weight: 600;
+}
+
+.modal-producto-separador {
+    height: 1px;
+    background: #eee7e1;
+    margin: 20px 0;
+}
+
+/* DESCRIPCIÓN Y MATERIALES */
+.modal-producto-seccion {
+    margin-bottom: 25px;
+}
+
+.modal-producto-seccion h3 {
+    color: #403630;
+    font-size: 13px;
+    font-weight: 600;
+    margin: 0 0 10px;
+}
+
+.modal-producto-seccion p {
+    color: #81766f;
+    font-size: 13px;
+    line-height: 1.8;
+    white-space: pre-line;
+    margin: 0;
+}
+
+.modal-producto-materiales {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.modal-producto-materiales span {
+    padding: 8px 13px;
+    border-radius: 20px;
+    background: #f4ede8;
+    color: #866b5d;
+    font-size: 12px;
+}
+
+/* DISPONIBILIDAD */
+.modal-producto-disponibilidad {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #6d7861;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.modal-producto-disponibilidad span {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #70a879;
+}
+
+.modal-producto-disponibilidad span.agotado {
+    background: #c66b62;
+}
+
+.modal-producto-stock {
+    margin: 8px 0 20px;
+    color: #9b918a;
+    font-size: 11px;
+}
+
+/* ====================================
+   ACCIONES: CANTIDAD + AÑADIR AL CARRITO
+   ==================================== */
+.modal-producto-acciones {
+    display: flex;
+    gap: 12px;
+    align-items: stretch;
+    margin-bottom: 10px;
+}
+
+.modal-producto-cantidad-selector {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: #f4ede8;
+    border-radius: 5px;
+    padding: 6px 8px;
+    flex-shrink: 0;
+}
+
+.modal-producto-cantidad-selector button {
+    width: 28px;
+    height: 28px;
+    border: none;
+    background: white;
+    border-radius: 4px;
+    color: #51453e;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1;
+    transition: 0.15s;
+}
+
+.modal-producto-cantidad-selector button:hover:not(:disabled) {
+    background: #a9816e;
+    color: white;
+}
+
+.modal-producto-cantidad-selector button:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+.modal-producto-cantidad-selector span {
+    min-width: 22px;
+    text-align: center;
+    font-size: 14px;
+    font-weight: 600;
+    color: #39302b;
+}
+
+/* BOTÓN AÑADIR AL CARRITO (principal) */
+.modal-producto-boton {
+    flex: 1;
+    padding: 14px;
+    border: none;
+    border-radius: 5px;
+    background: #a9816e;
+    color: white;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+.modal-producto-boton:hover:not(:disabled) {
+    background: #896858;
+}
+
+.modal-producto-boton:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+/* BOTÓN COMPRAR AHORA POR WHATSAPP (secundario) */
+.modal-producto-boton-wa {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #25d366;
+    border-radius: 5px;
+    background: transparent;
+    color: #1a9e4a;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.modal-producto-boton-wa:hover:not(:disabled) {
+    background: #25d366;
+    color: white;
+    border-color: #25d366;
+}
+
+.modal-producto-boton-wa:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+/* CARGA */
+.modal-producto-estado {
+    min-height: 350px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    color: #8b7c73;
+    font-size: 13px;
+    text-align: center;
+}
+
+.modal-producto-spinner {
+    width: 35px;
+    height: 35px;
+    border: 3px solid #eee5df;
+    border-top-color: #a9816e;
+    border-radius: 50%;
+    animation: modalGirar 0.8s linear infinite;
+}
+
+@keyframes modalGirar {
+    to { transform: rotate(360deg); }
+}
+
+@keyframes modalAparecer {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes modalSubir {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* TABLETS */
+@media (max-width: 750px) {
+    .modal-producto-overlay { padding: 15px; }
+
+    .modal-producto-contenido {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        padding: 25px;
+    }
+
+    .modal-producto-imagen-principal {
+        aspect-ratio: 1 / 0.85;
+    }
+
+    .modal-producto-info { padding: 0; }
+
+    .modal-producto-info h2 { padding-right: 25px; }
+}
+
+/* CELULARES */
+@media (max-width: 450px) {
+    .modal-producto-overlay { padding: 8px; }
+
+    .modal-producto {
+        max-height: 94vh;
+        border-radius: 9px;
+    }
+
+    .modal-producto-contenido {
+        padding: 18px;
+        gap: 15px;
+    }
+
+    .modal-producto-cerrar {
+        top: 10px;
+        right: 10px;
+    }
+
+    .modal-miniatura {
+        flex-basis: 62px;
+        height: 62px;
+    }
+}

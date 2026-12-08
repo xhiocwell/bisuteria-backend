@@ -1,0 +1,30 @@
+# Dependencias
+node_modules/
+backend/node_modules/
+
+# Builds
+dist/
+build/
+.vite/
+
+# Variables de entorno (NUNCA subir)
+.env
+.env.local
+.env.*.local
+backend/.env
+backend/.env.local
+
+# Logs
+*.log
+npm-debug.log*
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Editores
+.vscode/
+.idea/
+
+# OneDrive
+*.tmp
